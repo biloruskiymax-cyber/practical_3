@@ -1,0 +1,15 @@
+{
+  "name": "@syntax/npm-course",
+  "version": "1.0.1",
+  "description": "This is a demo npm course project",
+  "main": "index.js",
+  "scripts": {
+    "test": "node test.js"
+  },
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/syntax/npm-course.git"
+  },
+  "author": "Max Sintex",
+  "license": "ISC"
+}
